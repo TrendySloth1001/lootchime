@@ -1,0 +1,10 @@
+<resources>
+    <color name="splash_background">#FF120B24</color>
+
+    <!-- A plain dark screen in the app's own colour from tap to first frame; the card-stack intro takes over from there. -->
+    <style name="Theme.LootChime.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.LootChime</item>
+    </style>
+</resources>

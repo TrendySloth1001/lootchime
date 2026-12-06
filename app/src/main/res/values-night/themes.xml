@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.LootChime" parent="android:Theme.Material.NoActionBar" />
+</resources>

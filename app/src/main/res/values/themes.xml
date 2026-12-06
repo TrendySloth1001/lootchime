@@ -1,0 +1,4 @@
+<resources>
+    <!-- Window theme only; Compose draws the UI with Material 3 + dynamic colour. -->
+    <style name="Theme.LootChime" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
